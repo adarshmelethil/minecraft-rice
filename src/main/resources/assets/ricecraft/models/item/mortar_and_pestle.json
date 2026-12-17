@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "ricecraft:item/mortar_and_pestle"
+  }
+}

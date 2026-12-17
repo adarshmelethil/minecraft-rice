@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#ricecraft:cooked_rice",
+    "minecraft:dried_kelp"
+  ],
+  "result": {
+    "id": "ricecraft:onigiri",
+    "count": 2
+  }
+}

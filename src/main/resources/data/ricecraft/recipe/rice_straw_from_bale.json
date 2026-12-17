@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ricecraft:rice_straw_bale"
+  ],
+  "result": {
+    "id": "ricecraft:rice_straw",
+    "count": 9
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,has_water=false,lit=false": {
+      "model": "ricecraft:block/cooking_pot"
+    },
+    "facing=north,has_water=true,lit=false": {
+      "model": "ricecraft:block/cooking_pot_water"
+    },
+    "facing=north,has_water=false,lit=true": {
+      "model": "ricecraft:block/cooking_pot"
+    },
+    "facing=north,has_water=true,lit=true": {
+      "model": "ricecraft:block/cooking_pot_simmering"
+    },
+    "facing=east,has_water=false,lit=false": {
+      "model": "ricecraft:block/cooking_pot",
+      "y": 90
+    },
+    "facing=east,has_water=true,lit=false": {
+      "model": "ricecraft:block/cooking_pot_water",
+      "y": 90
+    },
+    "facing=east,has_water=false,lit=true": {
+      "model": "ricecraft:block/cooking_pot",
+      "y": 90
+    },
+    "facing=east,has_water=true,lit=true": {
+      "model": "ricecraft:block/cooking_pot_simmering",
+      "y": 90
+    },
+    "facing=south,has_water=false,lit=false": {
+      "model": "ricecraft:block/cooking_pot",
+      "y": 180
+    },
+    "facing=south,has_water=true,lit=false": {
+      "model": "ricecraft:block/cooking_pot_water",
+      "y": 180
+    },
+    "facing=south,has_water=false,lit=true": {
+      "model": "ricecraft:block/cooking_pot",
+      "y": 180
+    },
+    "facing=south,has_water=true,lit=true": {
+      "model": "ricecraft:block/cooking_pot_simmering",
+      "y": 180
+    },
+    "facing=west,has_water=false,lit=false": {
+      "model": "ricecraft:block/cooking_pot",
+      "y": 270
+    },
+    "facing=west,has_water=true,lit=false": {
+      "model": "ricecraft:block/cooking_pot_water",
+      "y": 270
+    },
+    "facing=west,has_water=false,lit=true": {
+      "model": "ricecraft:block/cooking_pot",
+      "y": 270
+    },
+    "facing=west,has_water=true,lit=true": {
+      "model": "ricecraft:block/cooking_pot_simmering",
+      "y": 270
+    }
+  }
+}

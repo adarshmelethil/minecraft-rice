@@ -1,0 +1,14 @@
+{
+  "type": "ricecraft:cooking",
+  "ingredients": [
+    "ricecraft:brown_rice"
+  ],
+  "result": {
+    "id": "ricecraft:cooked_brown_rice",
+    "count": 1
+  },
+  "water_cost": 1,
+  "cookingtime": 180,
+  "experience": 0.3,
+  "container": "minecraft:bowl"
+}

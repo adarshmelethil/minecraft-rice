@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ricecraft:mortar_and_pestle",
+    "ricecraft:paddy_rice",
+    "ricecraft:paddy_rice",
+    "ricecraft:paddy_rice",
+    "ricecraft:paddy_rice"
+  ],
+  "result": {
+    "id": "ricecraft:brown_rice",
+    "count": 4
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "ricecraft:cooking",
+  "ingredients": [
+    "#ricecraft:raw_rice",
+    "minecraft:chicken"
+  ],
+  "result": {
+    "id": "ricecraft:chicken_and_rice",
+    "count": 1
+  },
+  "water_cost": 1,
+  "cookingtime": 200,
+  "experience": 0.5,
+  "container": "minecraft:bowl"
+}

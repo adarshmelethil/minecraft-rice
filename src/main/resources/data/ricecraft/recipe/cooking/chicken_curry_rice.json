@@ -1,0 +1,17 @@
+{
+  "type": "ricecraft:cooking",
+  "ingredients": [
+    "#ricecraft:raw_rice",
+    "minecraft:chicken",
+    "minecraft:carrot",
+    "minecraft:potato"
+  ],
+  "result": {
+    "id": "ricecraft:chicken_curry_rice",
+    "count": 1
+  },
+  "water_cost": 1,
+  "cookingtime": 260,
+  "experience": 0.8,
+  "container": "minecraft:bowl"
+}

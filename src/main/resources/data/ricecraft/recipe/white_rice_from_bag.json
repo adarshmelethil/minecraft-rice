@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ricecraft:rice_bag"
+  ],
+  "result": {
+    "id": "ricecraft:white_rice",
+    "count": 9
+  }
+}

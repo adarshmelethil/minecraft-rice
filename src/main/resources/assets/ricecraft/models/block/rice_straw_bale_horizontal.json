@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "ricecraft:block/rice_straw_bale_top",
+    "side": "ricecraft:block/rice_straw_bale_side"
+  }
+}

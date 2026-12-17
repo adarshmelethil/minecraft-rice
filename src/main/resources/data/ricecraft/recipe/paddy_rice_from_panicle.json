@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ricecraft:rice_panicle"
+  ],
+  "result": {
+    "id": "ricecraft:paddy_rice",
+    "count": 3
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "ricecraft:rice_straw"
+  },
+  "result": {
+    "id": "ricecraft:rice_straw_bale",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "ricecraft:cooking",
+  "ingredients": [
+    "#ricecraft:raw_rice",
+    "minecraft:brown_mushroom",
+    "minecraft:red_mushroom"
+  ],
+  "result": {
+    "id": "ricecraft:mushroom_risotto",
+    "count": 1
+  },
+  "water_cost": 2,
+  "cookingtime": 220,
+  "experience": 0.6,
+  "container": "minecraft:bowl"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "ricecraft:cooking",
+  "ingredients": [
+    "#ricecraft:raw_rice",
+    "minecraft:salmon",
+    "minecraft:dried_kelp"
+  ],
+  "result": {
+    "id": "ricecraft:salmon_rice_bowl",
+    "count": 1
+  },
+  "water_cost": 1,
+  "cookingtime": 200,
+  "experience": 0.55,
+  "container": "minecraft:bowl"
+}

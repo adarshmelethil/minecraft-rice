@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ricecraft:cooked_white_rice",
+    "minecraft:salmon",
+    "minecraft:dried_kelp"
+  ],
+  "result": {
+    "id": "ricecraft:sushi_roll",
+    "count": 3
+  }
+}

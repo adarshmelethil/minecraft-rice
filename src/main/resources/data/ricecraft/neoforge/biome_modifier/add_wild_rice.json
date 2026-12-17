@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:swamp",
+    "minecraft:mangrove_swamp",
+    "minecraft:river",
+    "minecraft:jungle",
+    "minecraft:bamboo_jungle",
+    "minecraft:sparse_jungle"
+  ],
+  "features": [
+    "ricecraft:patch_wild_rice_bank",
+    "ricecraft:patch_wild_rice_shallow"
+  ],
+  "step": "vegetal_decoration"
+}

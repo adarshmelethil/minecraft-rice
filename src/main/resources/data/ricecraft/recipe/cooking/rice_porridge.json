@@ -1,0 +1,15 @@
+{
+  "type": "ricecraft:cooking",
+  "ingredients": [
+    "#ricecraft:raw_rice",
+    "#ricecraft:raw_rice"
+  ],
+  "result": {
+    "id": "ricecraft:rice_porridge",
+    "count": 1
+  },
+  "water_cost": 2,
+  "cookingtime": 200,
+  "experience": 0.35,
+  "container": "minecraft:bowl"
+}

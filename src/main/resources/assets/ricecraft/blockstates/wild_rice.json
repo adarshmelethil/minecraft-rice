@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "ricecraft:block/wild_rice_lower"
+    },
+    "half=upper": {
+      "model": "ricecraft:block/wild_rice_upper"
+    }
+  }
+}

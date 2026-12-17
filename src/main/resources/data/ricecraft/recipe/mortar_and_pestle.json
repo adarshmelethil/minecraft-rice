@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  S",
+    " C ",
+    "CCC"
+  ],
+  "key": {
+    "S": "minecraft:stick",
+    "C": "minecraft:cobblestone"
+  },
+  "result": {
+    "id": "ricecraft:mortar_and_pestle",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "ricecraft:cooking",
+  "ingredients": [
+    "#ricecraft:raw_rice",
+    "minecraft:egg",
+    "minecraft:carrot"
+  ],
+  "result": {
+    "id": "ricecraft:egg_fried_rice",
+    "count": 1
+  },
+  "water_cost": 1,
+  "cookingtime": 180,
+  "experience": 0.5,
+  "container": "minecraft:bowl"
+}

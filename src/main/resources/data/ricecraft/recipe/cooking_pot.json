@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "I I",
+    "B B",
+    "BBB"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "B": "minecraft:brick"
+  },
+  "result": {
+    "id": "ricecraft:cooking_pot",
+    "count": 1
+  }
+}

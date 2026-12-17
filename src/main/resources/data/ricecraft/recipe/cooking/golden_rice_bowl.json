@@ -1,0 +1,16 @@
+{
+  "type": "ricecraft:cooking",
+  "ingredients": [
+    "ricecraft:white_rice",
+    "minecraft:golden_carrot",
+    "minecraft:gold_nugget"
+  ],
+  "result": {
+    "id": "ricecraft:golden_rice_bowl",
+    "count": 1
+  },
+  "water_cost": 1,
+  "cookingtime": 240,
+  "experience": 1.0,
+  "container": "minecraft:bowl"
+}

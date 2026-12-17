@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "ricecraft:white_rice"
+  },
+  "result": {
+    "id": "ricecraft:rice_bag",
+    "count": 1
+  }
+}
